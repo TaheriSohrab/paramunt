@@ -54,7 +54,7 @@ function AppContent() {
   const [selected, setSelected] = useState<Product | null>(null);
   const [search, setSearch] = useState('');
   const [sort, setSort] = useState('default');
-  const [cart, setCart] = useState<CartLine[]>(() => { try { return JSON.parse(localStorage.getItem('paramount_cart') || '[]'); } catch { return []; } });
+  const [cart, setCart] = useState<CartLine[]>(() => { try { return JSON.parse(localStorage.getItem('paramunt_cart') || '[]'); } catch { return []; } });
   const [cartOpen, setCartOpen] = useState(false);
   const [checkoutOpen, setCheckoutOpen] = useState(false);
   const [mobileMenu, setMobileMenu] = useState(false);
@@ -82,7 +82,7 @@ function AppContent() {
   const [paymentInfo, setPaymentInfo] = useState<{cardNumber:string;holder:string}|null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
 
-  useEffect(() => { localStorage.setItem('paramount_cart', JSON.stringify(cart)); }, [cart]);
+  useEffect(() => { localStorage.setItem('paramunt_cart', JSON.stringify(cart)); }, [cart]);
   useEffect(() => {
     fetch('/api/products').then(async r => { const d = await r.json(); if (!r.ok) throw new Error(d.error || 'خطا در دریافت محصولات'); setProducts(d); setLoadState('ok'); })
       .catch(e => { setLoadError(e?.message || 'خطا در دریافت محصولات'); setLoadState('error'); });
@@ -153,7 +153,7 @@ function AppContent() {
       });
       const result = await response.json();
       if (!response.ok || !result.ok) throw new Error(result.error || 'ثبت سفارش انجام نشد.');
-      setOrderNumber(result.orderId); setOrderDone(true); setCart([]); localStorage.removeItem('paramount_cart');
+      setOrderNumber(result.orderId); setOrderDone(true); setCart([]); localStorage.removeItem('paramunt_cart');
       setBaleStatus(result.baleNotification || '');
     } catch (error:any) {
       setSubmitError(error?.message || 'ارتباط با سرور برقرار نشد. لطفاً دوباره تلاش کنید.');

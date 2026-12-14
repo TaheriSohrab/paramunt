@@ -20,7 +20,7 @@ const ordersDir = path.resolve(__dirname, 'data/orders');
 const receiptsDir = path.resolve(__dirname, 'data/receipts');
 const normalizeDigits = (value: string) => value.replace(/[۰-۹]/g, (digit) => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(digit))).replace(/[٠-٩]/g, (digit) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(digit)));
 
-app.get('/api/health', (_req, res) => res.json({ ok: true, service: 'paramount-storefront' }));
+app.get('/api/health', (_req, res) => res.json({ ok: true, service: 'paramunt-storefront' }));
 app.get('/api/config', (_req, res) => res.json({
   payment: process.env.PAYMENT_CARD_NUMBER && process.env.PAYMENT_CARD_HOLDER
     ? { cardNumber: process.env.PAYMENT_CARD_NUMBER, holder: process.env.PAYMENT_CARD_HOLDER }
@@ -140,5 +140,5 @@ if (process.env.NODE_ENV === 'production') {
 }
 
 app.listen(PORT, '0.0.0.0', () => {
-  console.log(`Paramount storefront running at http://localhost:${PORT}`);
+  console.log(`paramunt storefront running at http://localhost:${PORT}`);
 });
