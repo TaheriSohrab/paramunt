@@ -1,0 +1,6 @@
+{
+  "name": "FreshCart - Grocery App UI Kit",
+  "description": "High-fidelity grocery delivery application with catalog browsing, recipe meal kits, interactive cart, multi-step checkout, and real-time delivery tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

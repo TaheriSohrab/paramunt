@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300">
+  <rect width="400" height="300" fill="#f1f5f9"/>
+  <text x="50%" y="50%" text-anchor="middle" fill="#94a3b8" font-size="14" font-family="sans-serif">
+    No Image
+  </text>
+</svg>
