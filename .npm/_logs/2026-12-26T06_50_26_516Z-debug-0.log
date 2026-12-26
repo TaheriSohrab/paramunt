@@ -7,7 +7,7 @@
 6 silly config load:file:/usr/etc/npmrc
 7 verbose title npm run dev
 8 verbose argv "run" "dev"
-9 verbose logfile logs-max:10 dir:/root/.npm/_logs/2026-12-14T21_44_43_473Z-
-10 verbose logfile /root/.npm/_logs/2026-12-14T21_44_43_473Z-debug-0.log
+9 verbose logfile logs-max:10 dir:/root/.npm/_logs/2026-12-26T06_50_26_516Z-
+10 verbose logfile /root/.npm/_logs/2026-12-26T06_50_26_516Z-debug-0.log
 11 silly logfile start cleaning logs, removing 1 files
 12 silly logfile done cleaning log files

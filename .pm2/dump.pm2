@@ -34,7 +34,7 @@
       "PM2_USAGE": "CLI",
       "PM2_HOME": "/root/.pm2",
       "paramunt": {},
-      "unique_id": "23f940b2-42e8-4585-abc0-a82b337f08f7"
+      "unique_id": "b16efc1c-8be6-415f-9dcf-1806de1e7c86"
     },
     "merge_logs": true,
     "vizion": true,
@@ -84,9 +84,9 @@
     "OLDPWD": "/root",
     "PM2_USAGE": "CLI",
     "PM2_HOME": "/root/.pm2",
-    "unique_id": "23f940b2-42e8-4585-abc0-a82b337f08f7",
+    "unique_id": "b16efc1c-8be6-415f-9dcf-1806de1e7c86",
     "status": "online",
-    "pm_uptime": 1797283839402,
+    "pm_uptime": 1797680759216,
     "axm_actions": [
       {
         "action_name": "km:heapdump",
@@ -119,19 +119,19 @@
         "historic": true,
         "unit": "MiB",
         "type": "internal/v8/heap/total",
-        "value": "10.35"
+        "value": "13.85"
       },
       "Heap Usage": {
         "historic": true,
         "unit": "%",
         "type": "internal/v8/heap/usage",
-        "value": 79.02
+        "value": 75.6
       },
       "Used Heap Size": {
         "historic": true,
         "unit": "MiB",
         "type": "internal/v8/heap/used",
-        "value": "8.18"
+        "value": "10.47"
       },
       "Active requests": {
         "historic": true,
@@ -147,13 +147,13 @@
         "historic": true,
         "unit": "ms",
         "type": "internal/libuv/latency/p50",
-        "value": "0.62"
+        "value": "0.72"
       },
       "Event Loop Latency p95": {
         "historic": true,
         "unit": "ms",
         "type": "internal/libuv/latency/p95",
-        "value": "2.00"
+        "value": "1.66"
       }
     },
     "axm_options": {

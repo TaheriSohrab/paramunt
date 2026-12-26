@@ -6,7 +6,3 @@ coverage/
 *.log
 .env*
 !.env.example
-
-# Customer order data and uploaded payment receipts
-data/orders/
-data/receipts/

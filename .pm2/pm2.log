@@ -142,3 +142,101 @@
 2026-12-15T01:14:43: PM2 log: pid=15240 msg=process tree killed (5 pids)
 2026-12-15T01:14:43: PM2 log: App [paramunt:0] starting in -fork mode-
 2026-12-15T01:14:43: PM2 log: App [paramunt:0] online
+2026-12-16T18:45:51: PM2 log: Stopping app:paramunt id:0
+2026-12-16T18:45:52: PM2 log: pid=15339 msg=failed to kill - retrying in 100ms
+2026-12-16T18:45:52: PM2 log: pid=15339 msg=failed to kill - retrying in 100ms
+2026-12-16T18:45:52: PM2 log: pid=15339 msg=failed to kill - retrying in 100ms
+2026-12-16T18:45:52: PM2 log: pid=15339 msg=failed to kill - retrying in 100ms
+2026-12-16T18:45:52: PM2 log: App [paramunt:0] exited with code [0] via signal [SIGINT]
+2026-12-16T18:45:52: PM2 log: pid=15339 msg=process tree killed (4 pids)
+2026-12-16T18:45:52: PM2 log: App [paramunt:0] starting in -fork mode-
+2026-12-16T18:45:52: PM2 log: App [paramunt:0] online
+2026-12-16T18:47:35: PM2 log: Stopping app:paramunt id:0
+2026-12-16T18:47:35: PM2 log: App [paramunt:0] exited with code [0] via signal [SIGINT]
+2026-12-16T18:47:35: PM2 log: pid=51330 msg=process tree killed (4 pids)
+2026-12-16T18:47:35: PM2 log: App [paramunt:0] starting in -fork mode-
+2026-12-16T18:47:35: PM2 log: App [paramunt:0] online
+2026-12-16T18:48:40: PM2 log: Stopping app:paramunt id:0
+2026-12-16T18:48:40: PM2 log: App [paramunt:0] exited with code [0] via signal [SIGINT]
+2026-12-16T18:48:40: PM2 log: pid=51458 msg=process tree killed (4 pids)
+2026-12-16T18:48:40: PM2 log: App [paramunt:0] starting in -fork mode-
+2026-12-16T18:48:40: PM2 log: App [paramunt:0] online
+2026-12-17T13:45:16: PM2 log: ===============================================================================
+2026-12-17T13:45:16: PM2 log: --- New PM2 Daemon started ----------------------------------------------------
+2026-12-17T13:45:16: PM2 log: Time                 : Thu Dec 17 2026 13:45:16 GMT+0330 (Iran Standard Time)
+2026-12-17T13:45:16: PM2 log: PM2 version          : 7.1.4
+2026-12-17T13:45:16: PM2 log: Node.js version      : 22.24.0
+2026-12-17T13:45:16: PM2 log: Current arch         : x64
+2026-12-17T13:45:16: PM2 log: PM2 home             : /root/.pm2
+2026-12-17T13:45:16: PM2 log: PM2 PID file         : /root/.pm2/pm2.pid
+2026-12-17T13:45:16: PM2 log: RPC socket file      : /root/.pm2/rpc.sock
+2026-12-17T13:45:16: PM2 log: BUS socket file      : /root/.pm2/pub.sock
+2026-12-17T13:45:16: PM2 log: Application log path : /root/.pm2/logs
+2026-12-17T13:45:16: PM2 log: Worker Interval      : 30000
+2026-12-17T13:45:16: PM2 log: Process dump file    : /root/.pm2/dump.pm2
+2026-12-17T13:45:16: PM2 log: Concurrent actions   : 2
+2026-12-17T13:45:16: PM2 log: SIGTERM timeout      : 1600
+2026-12-17T13:45:16: PM2 log: Runtime Binary       : /usr/bin/node
+2026-12-17T13:45:16: PM2 log: ===============================================================================
+2026-12-17T13:45:16: PM2 log: App [paramunt:0] starting in -fork mode-
+2026-12-17T13:45:16: PM2 log: App [paramunt:0] online
+2026-12-19T15:15:58: PM2 log: ===============================================================================
+2026-12-19T15:15:59: PM2 log: --- New PM2 Daemon started ----------------------------------------------------
+2026-12-19T15:15:59: PM2 log: Time                 : Sat Dec 19 2026 15:15:59 GMT+0330 (Iran Standard Time)
+2026-12-19T15:15:59: PM2 log: PM2 version          : 7.1.4
+2026-12-19T15:15:59: PM2 log: Node.js version      : 22.24.0
+2026-12-19T15:15:59: PM2 log: Current arch         : x64
+2026-12-19T15:15:59: PM2 log: PM2 home             : /root/.pm2
+2026-12-19T15:15:59: PM2 log: PM2 PID file         : /root/.pm2/pm2.pid
+2026-12-19T15:15:59: PM2 log: RPC socket file      : /root/.pm2/rpc.sock
+2026-12-19T15:15:59: PM2 log: BUS socket file      : /root/.pm2/pub.sock
+2026-12-19T15:15:59: PM2 log: Application log path : /root/.pm2/logs
+2026-12-19T15:15:59: PM2 log: Worker Interval      : 30000
+2026-12-19T15:15:59: PM2 log: Process dump file    : /root/.pm2/dump.pm2
+2026-12-19T15:15:59: PM2 log: Concurrent actions   : 2
+2026-12-19T15:15:59: PM2 log: SIGTERM timeout      : 1600
+2026-12-19T15:15:59: PM2 log: Runtime Binary       : /usr/bin/node
+2026-12-19T15:15:59: PM2 log: ===============================================================================
+2026-12-19T15:15:59: PM2 log: App [paramunt:0] starting in -fork mode-
+2026-12-19T15:15:59: PM2 log: App [paramunt:0] online
+2026-12-24T12:23:52: PM2 log: Stopping app:paramunt id:0
+2026-12-24T12:23:52: PM2 log: pid=855 msg=failed to kill - retrying in 100ms
+2026-12-24T12:23:52: PM2 log: App [paramunt:0] exited with code [0] via signal [SIGINT]
+2026-12-24T12:23:52: PM2 log: pid=855 msg=process tree killed (5 pids)
+2026-12-24T12:23:52: PM2 log: App [paramunt:0] starting in -fork mode-
+2026-12-24T12:23:53: PM2 log: App [paramunt:0] online
+2026-12-26T08:59:50: PM2 log: Stopping app:paramunt id:0
+2026-12-26T08:59:50: PM2 log: App [paramunt:0] exited with code [0] via signal [SIGINT]
+2026-12-26T08:59:50: PM2 log: pid=109173 msg=process tree killed (4 pids)
+2026-12-26T08:59:50: PM2 log: App [paramunt:0] starting in -fork mode-
+2026-12-26T08:59:50: PM2 log: App [paramunt:0] online
+2026-12-26T09:04:41: PM2 log: Stopping app:paramunt id:0
+2026-12-26T09:04:41: PM2 log: App [paramunt:0] exited with code [0] via signal [SIGINT]
+2026-12-26T09:04:41: PM2 log: pid=138214 msg=process tree killed (5 pids)
+2026-12-26T09:04:41: PM2 log: App [paramunt:0] starting in -fork mode-
+2026-12-26T09:04:41: PM2 log: App [paramunt:0] online
+2026-12-26T09:19:52: PM2 log: Stopping app:paramunt id:0
+2026-12-26T09:19:52: PM2 log: App [paramunt:0] exited with code [0] via signal [SIGINT]
+2026-12-26T09:19:52: PM2 log: pid=138375 msg=process tree killed (4 pids)
+2026-12-26T09:19:52: PM2 log: App [paramunt:0] starting in -fork mode-
+2026-12-26T09:19:52: PM2 log: App [paramunt:0] online
+2026-12-26T10:20:26: PM2 log: Stopping app:paramunt id:0
+2026-12-26T10:20:26: PM2 log: App [paramunt:0] exited with code [0] via signal [SIGINT]
+2026-12-26T10:20:26: PM2 log: pid=138609 msg=process tree killed (5 pids)
+2026-12-26T10:20:26: PM2 log: App [paramunt:0] starting in -fork mode-
+2026-12-26T10:20:26: PM2 log: App [paramunt:0] online
+2026-12-26T10:25:50: PM2 log: Stopping app:paramunt id:0
+2026-12-26T10:25:50: PM2 log: App [paramunt:0] exited with code [0] via signal [SIGINT]
+2026-12-26T10:25:51: PM2 log: pid=139567 msg=process tree killed (4 pids)
+2026-12-26T10:25:51: PM2 log: App [paramunt:0] starting in -fork mode-
+2026-12-26T10:25:51: PM2 log: App [paramunt:0] online
+2026-12-26T10:30:57: PM2 log: Stopping app:paramunt id:0
+2026-12-26T10:30:57: PM2 log: App [paramunt:0] exited with code [0] via signal [SIGINT]
+2026-12-26T10:30:57: PM2 log: pid=139790 msg=process tree killed (4 pids)
+2026-12-26T10:30:57: PM2 log: App [paramunt:0] starting in -fork mode-
+2026-12-26T10:30:57: PM2 log: App [paramunt:0] online
+2026-12-26T10:38:01: PM2 log: Stopping app:paramunt id:0
+2026-12-26T10:38:01: PM2 log: App [paramunt:0] exited with code [0] via signal [SIGINT]
+2026-12-26T10:38:01: PM2 log: pid=139932 msg=process tree killed (4 pids)
+2026-12-26T10:38:01: PM2 log: App [paramunt:0] starting in -fork mode-
+2026-12-26T10:38:01: PM2 log: App [paramunt:0] online

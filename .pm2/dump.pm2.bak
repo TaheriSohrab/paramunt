@@ -2,12 +2,14 @@
   {
     "name": "paramunt",
     "namespace": "default",
+    "cwd": "/root/paramunt",
     "args": [
-      "start"
+      "run",
+      "dev"
     ],
     "env": {
       "SHELL": "/bin/bash",
-      "PWD": "/root",
+      "PWD": "/root/paramunt",
       "LOGNAME": "root",
       "XDG_SESSION_TYPE": "tty",
       "HOME": "/root",
@@ -28,12 +30,11 @@
       "DBUS_SESSION_BUS_ADDRESS": "unix:path=/run/user/0/bus",
       "SSH_TTY": "/dev/pts/1",
       "_": "/usr/bin/pm2",
-      "OLDPWD": "/root/paramunt",
+      "OLDPWD": "/root",
       "PM2_USAGE": "CLI",
-      "PM2_INTERACTOR_PROCESSING": "true",
       "PM2_HOME": "/root/.pm2",
       "paramunt": {},
-      "unique_id": "14753432-b2cc-42f4-8bcf-0b0917dd070a"
+      "unique_id": "23f940b2-42e8-4585-abc0-a82b337f08f7"
     },
     "merge_logs": true,
     "vizion": true,
@@ -49,7 +50,7 @@
     "kill_retry_time": 100,
     "node_args": [],
     "pm_exec_path": "/usr/bin/npm",
-    "pm_cwd": "/root",
+    "pm_cwd": "/root/paramunt",
     "exec_interpreter": "/usr/bin/node",
     "exec_mode": "fork_mode",
     "pm_out_log_path": "/root/.pm2/logs/paramunt-out.log",
@@ -59,7 +60,7 @@
     "vizion_running": false,
     "NODE_APP_INSTANCE": 0,
     "SHELL": "/bin/bash",
-    "PWD": "/root",
+    "PWD": "/root/paramunt",
     "LOGNAME": "root",
     "XDG_SESSION_TYPE": "tty",
     "HOME": "/root",
@@ -80,15 +81,81 @@
     "DBUS_SESSION_BUS_ADDRESS": "unix:path=/run/user/0/bus",
     "SSH_TTY": "/dev/pts/1",
     "_": "/usr/bin/pm2",
-    "OLDPWD": "/root/paramunt",
+    "OLDPWD": "/root",
     "PM2_USAGE": "CLI",
-    "PM2_INTERACTOR_PROCESSING": "true",
     "PM2_HOME": "/root/.pm2",
-    "unique_id": "14753432-b2cc-42f4-8bcf-0b0917dd070a",
-    "status": "errored",
-    "pm_uptime": 1797283747397,
-    "axm_actions": [],
-    "axm_monitor": {},
+    "unique_id": "23f940b2-42e8-4585-abc0-a82b337f08f7",
+    "status": "online",
+    "pm_uptime": 1797283839402,
+    "axm_actions": [
+      {
+        "action_name": "km:heapdump",
+        "action_type": "internal",
+        "arity": 2
+      },
+      {
+        "action_name": "km:cpu:profiling:start",
+        "action_type": "internal",
+        "arity": 2
+      },
+      {
+        "action_name": "km:cpu:profiling:stop",
+        "action_type": "internal",
+        "arity": 1
+      },
+      {
+        "action_name": "km:heap:sampling:start",
+        "action_type": "internal",
+        "arity": 2
+      },
+      {
+        "action_name": "km:heap:sampling:stop",
+        "action_type": "internal",
+        "arity": 1
+      }
+    ],
+    "axm_monitor": {
+      "Heap Size": {
+        "historic": true,
+        "unit": "MiB",
+        "type": "internal/v8/heap/total",
+        "value": "10.35"
+      },
+      "Heap Usage": {
+        "historic": true,
+        "unit": "%",
+        "type": "internal/v8/heap/usage",
+        "value": 79.02
+      },
+      "Used Heap Size": {
+        "historic": true,
+        "unit": "MiB",
+        "type": "internal/v8/heap/used",
+        "value": "8.18"
+      },
+      "Active requests": {
+        "historic": true,
+        "type": "internal/libuv/requests",
+        "value": 0
+      },
+      "Active handles": {
+        "historic": true,
+        "type": "internal/libuv/handles",
+        "value": 5
+      },
+      "Event Loop Latency": {
+        "historic": true,
+        "unit": "ms",
+        "type": "internal/libuv/latency/p50",
+        "value": "0.62"
+      },
+      "Event Loop Latency p95": {
+        "historic": true,
+        "unit": "ms",
+        "type": "internal/libuv/latency/p95",
+        "value": "2.00"
+      }
+    },
     "axm_options": {
       "error": true,
       "heapdump": true,
@@ -119,11 +186,10 @@
       "module_version": "7.1.4"
     },
     "axm_dynamic": {},
-    "created_at": null,
-    "restart_time": 30,
+    "created_at": 1797283839402,
+    "restart_time": 0,
     "unstable_restarts": 0,
     "version": "N/A",
-    "node_version": "22.24.0",
-    "exit_code": 254
+    "node_version": "22.24.0"
   }
 ]
